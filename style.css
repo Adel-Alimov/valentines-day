@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Bellota:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Caveat:wght@400..700&display=swap');
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #FCB4D5;
+    overflow: hidden;
+}
+
+h1{
+    margin: 0;
+}
+
+.container{
+    display: flex;
+}
+
+.hearts_back{
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.heart{
+    animation: float 12s infinite ease-in-out;
+    will-change: transform, opacity;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) translateX(0) rotate(0deg);
+        opacity: 0.6;
+    }
+    25% {
+        transform: translateY(-5vh) translateX(1vw) rotate(8deg);
+        opacity: 0.9;
+    }
+    50% {
+        transform: translateY(-10vh) translateX(-1vw) rotate(-5deg);
+        opacity: 1;
+    }
+    75% {
+        transform: translateY(-5vh) translateX(4vw) rotate(6deg);
+        opacity: 0.8;
+    }
+        100% {
+        transform: translateY(0) translateX(0) rotate(0deg);
+        opacity: 0.6;
+        }
+}
+
+.heart1{
+    position: absolute;
+    top: 400px;
+}
+
+.heart2{
+    position: absolute;
+    top: 80px;
+    left: -20px;
+}
+
+.heart3{
+    position: absolute;
+    left: 450px;
+}
+
+.heart4{
+    position: absolute;
+    left: 1100px;
+}
+
+.heart5{
+    position: absolute;
+    left: 1250px;
+    top: 450px;
+}
+
+.heart6{
+    position: absolute;
+    left: 750px;
+    top: 620px;
+}
+
+.heart7{
+    position: absolute;
+    left: 750px;
+    top: 300px;
+}
+
+.heart8{
+    position: absolute;
+    left: 400px;
+    top: 350px;
+}
+
+.scene{
+    perspective: 1200px;
+    margin: 0 auto;
+    margin-top: 100px;
+    height: 517px;
+    width: 388px;
+    position: relative;
+}
+
+.anim{
+    animation: gentlePulse 3s ease-in-out infinite;   
+    backface-visibility: hidden;
+}
+
+@keyframes gentlePulse {
+    0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.11); }   /* или 1.06–1.08 для заметности */
+}
+
+.card{
+    position: relative;
+    transform-style: preserve-3d;
+    width: 100%;
+    height: 100%;
+    transition: transform 1.1s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    background-color: #E75480;
+    box-shadow: 10px 10px 0 5px #561F2F;
+    border-radius: 30px;
+}
+
+.card.flipped {
+    transform: rotateY(180deg);
+}
+
+.card.flipped .back {
+    animation: none;
+}
+
+.card.flipped .front {
+    animation: none;           
+}
+
+.image-front{
+    display: flex;
+    justify-content: center;
+}
+
+.title-front{
+    color: #ffffff;
+    font-family: 'Caveat';
+    font-size: 40px;
+    text-align: center;
+}
+
+.front, .back {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;  
+    border-radius: 16px;               
+}
+
+.back{
+    margin-top: 15px;
+    transform: rotateY(180deg);
+}
+
+.anim1{
+    animation: animation1 1s ease-in-out;
+}
+
+@keyframes animation1 {
+    0%{
+        transform: scale(0);
+        opacity: 0;
+    }
+    50%{
+        opacity: 0.5;
+    }
+    100%{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.love-title{
+    text-align: center;
+    color: #ffffff;
+    font-family: 'Bellota';
+    font-weight: bold;
+}
+
+.love-image{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.love-button{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+
+#no{
+    position: relative;
+}
+
+.button{
+    width: 120px;
+    height: 50px;
+    border-radius: 20px;
+    font-family: 'Caveat';
+    font-weight: bold;
+    font-size: 30px;
+}
+
+button{
+    cursor: pointer;
+}
+
+.text{
+    padding: 10px;
+    color: #ffffff;
+    font-size: 36px;
+    text-align: center;
+}
+
+.kupon-button{
+    display: flex;
+    justify-content: center;
+}
+
+.rolls-image{
+    display: flex;
+    justify-content: center;
+}
